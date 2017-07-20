@@ -12,3 +12,5 @@ added features:
 To Do:
 - Finish 2 hands gesture for screen magnification
 - add cursor x,y to debug menu
+
+-2xA
