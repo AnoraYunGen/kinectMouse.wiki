@@ -8,3 +8,7 @@ added features:
 - added details to the debug page
 - linked debug details to the main program
 - details consists of Right and Left hand (x,y,z) coordinates
+
+To Do:
+- Finish 2 hands gesture for screen magnification
+- add cursor x,y to debug menu
